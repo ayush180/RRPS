@@ -1,0 +1,622 @@
+{
+  "salmon_fillet": {
+    "name": "Salmon Fillet",
+    "id": "salmon_fillet",
+    "unit": "grams",
+    "shelf_life_days": 3,
+    "lead_time_days": 1,
+    "unit_cost": 0.035,
+    "min_order": 1000,
+    "current_stock": 1627
+  },
+  "lemon": {
+    "name": "Lemon",
+    "id": "lemon",
+    "unit": "grams",
+    "shelf_life_days": 14,
+    "lead_time_days": 2,
+    "unit_cost": 0.008,
+    "min_order": 500,
+    "current_stock": 481
+  },
+  "olive_oil": {
+    "name": "Olive Oil",
+    "id": "olive_oil",
+    "unit": "ml",
+    "shelf_life_days": 365,
+    "lead_time_days": 2,
+    "unit_cost": 0.012,
+    "min_order": 1000,
+    "current_stock": 478
+  },
+  "asparagus": {
+    "name": "Asparagus",
+    "id": "asparagus",
+    "unit": "grams",
+    "shelf_life_days": 4,
+    "lead_time_days": 2,
+    "unit_cost": 0.018,
+    "min_order": 500,
+    "current_stock": 480
+  },
+  "butter": {
+    "name": "Butter",
+    "id": "butter",
+    "unit": "grams",
+    "shelf_life_days": 21,
+    "lead_time_days": 2,
+    "unit_cost": 0.008,
+    "min_order": 1000,
+    "current_stock": 872
+  },
+  "chicken_breast": {
+    "name": "Chicken Breast",
+    "id": "chicken_breast",
+    "unit": "grams",
+    "shelf_life_days": 4,
+    "lead_time_days": 2,
+    "unit_cost": 0.012,
+    "min_order": 2000,
+    "current_stock": 1368
+  },
+  "mozzarella": {
+    "name": "Mozzarella",
+    "id": "mozzarella",
+    "unit": "grams",
+    "shelf_life_days": 10,
+    "lead_time_days": 2,
+    "unit_cost": 0.015,
+    "min_order": 1000,
+    "current_stock": 1779
+  },
+  "tomato_sauce": {
+    "name": "Tomato Sauce",
+    "id": "tomato_sauce",
+    "unit": "grams",
+    "shelf_life_days": 30,
+    "lead_time_days": 2,
+    "unit_cost": 0.005,
+    "min_order": 1000,
+    "current_stock": 2125
+  },
+  "breadcrumbs": {
+    "name": "Breadcrumbs",
+    "id": "breadcrumbs",
+    "unit": "grams",
+    "shelf_life_days": 90,
+    "lead_time_days": 2,
+    "unit_cost": 0.004,
+    "min_order": 500,
+    "current_stock": 586
+  },
+  "pasta": {
+    "name": "Pasta",
+    "id": "pasta",
+    "unit": "grams",
+    "shelf_life_days": 180,
+    "lead_time_days": 2,
+    "unit_cost": 0.004,
+    "min_order": 2000,
+    "current_stock": 5497
+  },
+  "ribeye": {
+    "name": "Ribeye",
+    "id": "ribeye",
+    "unit": "grams",
+    "shelf_life_days": 5,
+    "lead_time_days": 2,
+    "unit_cost": 0.045,
+    "min_order": 1500,
+    "current_stock": 2394
+  },
+  "garlic": {
+    "name": "Garlic",
+    "id": "garlic",
+    "unit": "grams",
+    "shelf_life_days": 21,
+    "lead_time_days": 2,
+    "unit_cost": 0.015,
+    "min_order": 300,
+    "current_stock": 299
+  },
+  "rosemary": {
+    "name": "Rosemary",
+    "id": "rosemary",
+    "unit": "grams",
+    "shelf_life_days": 7,
+    "lead_time_days": 2,
+    "unit_cost": 0.035,
+    "min_order": 100,
+    "current_stock": 30
+  },
+  "potato": {
+    "name": "Potato",
+    "id": "potato",
+    "unit": "grams",
+    "shelf_life_days": 21,
+    "lead_time_days": 2,
+    "unit_cost": 0.003,
+    "min_order": 2000,
+    "current_stock": 4312
+  },
+  "arborio_rice": {
+    "name": "Arborio Rice",
+    "id": "arborio_rice",
+    "unit": "grams",
+    "shelf_life_days": 365,
+    "lead_time_days": 2,
+    "unit_cost": 0.006,
+    "min_order": 1000,
+    "current_stock": 1071
+  },
+  "mushrooms": {
+    "name": "Mushrooms",
+    "id": "mushrooms",
+    "unit": "grams",
+    "shelf_life_days": 5,
+    "lead_time_days": 2,
+    "unit_cost": 0.01,
+    "min_order": 500,
+    "current_stock": 650
+  },
+  "parmesan": {
+    "name": "Parmesan",
+    "id": "parmesan",
+    "unit": "grams",
+    "shelf_life_days": 30,
+    "lead_time_days": 2,
+    "unit_cost": 0.025,
+    "min_order": 500,
+    "current_stock": 804
+  },
+  "onion": {
+    "name": "Onion",
+    "id": "onion",
+    "unit": "grams",
+    "shelf_life_days": 30,
+    "lead_time_days": 2,
+    "unit_cost": 0.003,
+    "min_order": 1000,
+    "current_stock": 892
+  },
+  "white_wine": {
+    "name": "White Wine",
+    "id": "white_wine",
+    "unit": "ml",
+    "shelf_life_days": 30,
+    "lead_time_days": 2,
+    "unit_cost": 0.01,
+    "min_order": 750,
+    "current_stock": 854
+  },
+  "white_fish": {
+    "name": "White Fish",
+    "id": "white_fish",
+    "unit": "grams",
+    "shelf_life_days": 3,
+    "lead_time_days": 1,
+    "unit_cost": 0.025,
+    "min_order": 1000,
+    "current_stock": 968
+  },
+  "tortillas": {
+    "name": "Tortillas",
+    "id": "tortillas",
+    "unit": "grams",
+    "shelf_life_days": 14,
+    "lead_time_days": 2,
+    "unit_cost": 0.005,
+    "min_order": 500,
+    "current_stock": 887
+  },
+  "cabbage": {
+    "name": "Cabbage",
+    "id": "cabbage",
+    "unit": "grams",
+    "shelf_life_days": 10,
+    "lead_time_days": 2,
+    "unit_cost": 0.003,
+    "min_order": 500,
+    "current_stock": 545
+  },
+  "lime": {
+    "name": "Lime",
+    "id": "lime",
+    "unit": "grams",
+    "shelf_life_days": 14,
+    "lead_time_days": 2,
+    "unit_cost": 0.008,
+    "min_order": 300,
+    "current_stock": 236
+  },
+  "sour_cream": {
+    "name": "Sour Cream",
+    "id": "sour_cream",
+    "unit": "grams",
+    "shelf_life_days": 14,
+    "lead_time_days": 2,
+    "unit_cost": 0.007,
+    "min_order": 500,
+    "current_stock": 261
+  },
+  "avocado": {
+    "name": "Avocado",
+    "id": "avocado",
+    "unit": "grams",
+    "shelf_life_days": 4,
+    "lead_time_days": 2,
+    "unit_cost": 0.02,
+    "min_order": 500,
+    "current_stock": 215
+  },
+  "romaine_lettuce": {
+    "name": "Romaine Lettuce",
+    "id": "romaine_lettuce",
+    "unit": "grams",
+    "shelf_life_days": 5,
+    "lead_time_days": 2,
+    "unit_cost": 0.006,
+    "min_order": 500,
+    "current_stock": 605
+  },
+  "croutons": {
+    "name": "Croutons",
+    "id": "croutons",
+    "unit": "grams",
+    "shelf_life_days": 30,
+    "lead_time_days": 2,
+    "unit_cost": 0.008,
+    "min_order": 500,
+    "current_stock": 251
+  },
+  "caesar_dressing": {
+    "name": "Caesar Dressing",
+    "id": "caesar_dressing",
+    "unit": "ml",
+    "shelf_life_days": 30,
+    "lead_time_days": 2,
+    "unit_cost": 0.01,
+    "min_order": 500,
+    "current_stock": 369
+  },
+  "tomatoes": {
+    "name": "Tomatoes",
+    "id": "tomatoes",
+    "unit": "grams",
+    "shelf_life_days": 5,
+    "lead_time_days": 2,
+    "unit_cost": 0.005,
+    "min_order": 1000,
+    "current_stock": 1139
+  },
+  "basil": {
+    "name": "Basil",
+    "id": "basil",
+    "unit": "grams",
+    "shelf_life_days": 5,
+    "lead_time_days": 2,
+    "unit_cost": 0.03,
+    "min_order": 200,
+    "current_stock": 51
+  },
+  "cream": {
+    "name": "Cream",
+    "id": "cream",
+    "unit": "grams",
+    "shelf_life_days": 7,
+    "lead_time_days": 2,
+    "unit_cost": 0.006,
+    "min_order": 500,
+    "current_stock": 337
+  },
+  "bread": {
+    "name": "Bread",
+    "id": "bread",
+    "unit": "grams",
+    "shelf_life_days": 3,
+    "lead_time_days": 2,
+    "unit_cost": 0.005,
+    "min_order": 1000,
+    "current_stock": 1059
+  },
+  "calamari": {
+    "name": "Calamari",
+    "id": "calamari",
+    "unit": "grams",
+    "shelf_life_days": 3,
+    "lead_time_days": 1,
+    "unit_cost": 0.028,
+    "min_order": 1000,
+    "current_stock": 574
+  },
+  "flour": {
+    "name": "Flour",
+    "id": "flour",
+    "unit": "grams",
+    "shelf_life_days": 180,
+    "lead_time_days": 2,
+    "unit_cost": 0.002,
+    "min_order": 2000,
+    "current_stock": 585
+  },
+  "marinara_sauce": {
+    "name": "Marinara Sauce",
+    "id": "marinara_sauce",
+    "unit": "grams",
+    "shelf_life_days": 30,
+    "lead_time_days": 2,
+    "unit_cost": 0.005,
+    "min_order": 1000,
+    "current_stock": 409
+  },
+  "chicken_wings": {
+    "name": "Chicken Wings",
+    "id": "chicken_wings",
+    "unit": "grams",
+    "shelf_life_days": 4,
+    "lead_time_days": 2,
+    "unit_cost": 0.01,
+    "min_order": 2000,
+    "current_stock": 1255
+  },
+  "hot_sauce": {
+    "name": "Hot Sauce",
+    "id": "hot_sauce",
+    "unit": "ml",
+    "shelf_life_days": 180,
+    "lead_time_days": 2,
+    "unit_cost": 0.008,
+    "min_order": 500,
+    "current_stock": 371
+  },
+  "celery": {
+    "name": "Celery",
+    "id": "celery",
+    "unit": "grams",
+    "shelf_life_days": 7,
+    "lead_time_days": 2,
+    "unit_cost": 0.004,
+    "min_order": 300,
+    "current_stock": 267
+  },
+  "blue_cheese_dressing": {
+    "name": "Blue Cheese Dressing",
+    "id": "blue_cheese_dressing",
+    "unit": "ml",
+    "shelf_life_days": 21,
+    "lead_time_days": 2,
+    "unit_cost": 0.012,
+    "min_order": 500,
+    "current_stock": 138
+  },
+  "pizza_dough": {
+    "name": "Pizza Dough",
+    "id": "pizza_dough",
+    "unit": "grams",
+    "shelf_life_days": 3,
+    "lead_time_days": 2,
+    "unit_cost": 0.004,
+    "min_order": 1500,
+    "current_stock": 1331
+  },
+  "pancetta": {
+    "name": "Pancetta",
+    "id": "pancetta",
+    "unit": "grams",
+    "shelf_life_days": 14,
+    "lead_time_days": 2,
+    "unit_cost": 0.03,
+    "min_order": 500,
+    "current_stock": 550
+  },
+  "egg": {
+    "name": "Egg",
+    "id": "egg",
+    "unit": "grams",
+    "shelf_life_days": 21,
+    "lead_time_days": 2,
+    "unit_cost": 0.004,
+    "min_order": 500,
+    "current_stock": 1008
+  },
+  "black_pepper": {
+    "name": "Black Pepper",
+    "id": "black_pepper",
+    "unit": "grams",
+    "shelf_life_days": 365,
+    "lead_time_days": 2,
+    "unit_cost": 0.04,
+    "min_order": 100,
+    "current_stock": 26
+  },
+  "veggie_patty": {
+    "name": "Veggie Patty",
+    "id": "veggie_patty",
+    "unit": "grams",
+    "shelf_life_days": 14,
+    "lead_time_days": 2,
+    "unit_cost": 0.015,
+    "min_order": 500,
+    "current_stock": 689
+  },
+  "burger_bun": {
+    "name": "Burger Bun",
+    "id": "burger_bun",
+    "unit": "grams",
+    "shelf_life_days": 4,
+    "lead_time_days": 2,
+    "unit_cost": 0.006,
+    "min_order": 500,
+    "current_stock": 164
+  },
+  "lettuce": {
+    "name": "Lettuce",
+    "id": "lettuce",
+    "unit": "grams",
+    "shelf_life_days": 5,
+    "lead_time_days": 2,
+    "unit_cost": 0.006,
+    "min_order": 300,
+    "current_stock": 115
+  },
+  "pickles": {
+    "name": "Pickles",
+    "id": "pickles",
+    "unit": "grams",
+    "shelf_life_days": 60,
+    "lead_time_days": 2,
+    "unit_cost": 0.006,
+    "min_order": 500,
+    "current_stock": 86
+  },
+  "shrimp": {
+    "name": "Shrimp",
+    "id": "shrimp",
+    "unit": "grams",
+    "shelf_life_days": 3,
+    "lead_time_days": 1,
+    "unit_cost": 0.03,
+    "min_order": 1000,
+    "current_stock": 441
+  },
+  "dark_chocolate": {
+    "name": "Dark Chocolate",
+    "id": "dark_chocolate",
+    "unit": "grams",
+    "shelf_life_days": 180,
+    "lead_time_days": 2,
+    "unit_cost": 0.02,
+    "min_order": 500,
+    "current_stock": 676
+  },
+  "sugar": {
+    "name": "Sugar",
+    "id": "sugar",
+    "unit": "grams",
+    "shelf_life_days": 365,
+    "lead_time_days": 2,
+    "unit_cost": 0.002,
+    "min_order": 1000,
+    "current_stock": 659
+  },
+  "mascarpone": {
+    "name": "Mascarpone",
+    "id": "mascarpone",
+    "unit": "grams",
+    "shelf_life_days": 10,
+    "lead_time_days": 2,
+    "unit_cost": 0.018,
+    "min_order": 500,
+    "current_stock": 449
+  },
+  "espresso": {
+    "name": "Espresso",
+    "id": "espresso",
+    "unit": "ml",
+    "shelf_life_days": 90,
+    "lead_time_days": 2,
+    "unit_cost": 0.025,
+    "min_order": 500,
+    "current_stock": 198
+  },
+  "ladyfingers": {
+    "name": "Ladyfingers",
+    "id": "ladyfingers",
+    "unit": "grams",
+    "shelf_life_days": 60,
+    "lead_time_days": 2,
+    "unit_cost": 0.012,
+    "min_order": 500,
+    "current_stock": 266
+  },
+  "cocoa_powder": {
+    "name": "Cocoa Powder",
+    "id": "cocoa_powder",
+    "unit": "grams",
+    "shelf_life_days": 365,
+    "lead_time_days": 2,
+    "unit_cost": 0.015,
+    "min_order": 300,
+    "current_stock": 64
+  },
+  "cream_cheese": {
+    "name": "Cream Cheese",
+    "id": "cream_cheese",
+    "unit": "grams",
+    "shelf_life_days": 14,
+    "lead_time_days": 2,
+    "unit_cost": 0.012,
+    "min_order": 500,
+    "current_stock": 336
+  },
+  "graham_crackers": {
+    "name": "Graham Crackers",
+    "id": "graham_crackers",
+    "unit": "grams",
+    "shelf_life_days": 90,
+    "lead_time_days": 2,
+    "unit_cost": 0.008,
+    "min_order": 500,
+    "current_stock": 212
+  },
+  "vanilla": {
+    "name": "Vanilla",
+    "id": "vanilla",
+    "unit": "ml",
+    "shelf_life_days": 365,
+    "lead_time_days": 2,
+    "unit_cost": 0.1,
+    "min_order": 100,
+    "current_stock": 23
+  },
+  "parsley": {
+    "name": "Parsley",
+    "id": "parsley",
+    "unit": "grams",
+    "shelf_life_days": 5,
+    "lead_time_days": 2,
+    "unit_cost": 0.025,
+    "min_order": 200,
+    "current_stock": 29
+  },
+  "truffle_oil": {
+    "name": "Truffle Oil",
+    "id": "truffle_oil",
+    "unit": "ml",
+    "shelf_life_days": 180,
+    "lead_time_days": 2,
+    "unit_cost": 0.08,
+    "min_order": 200,
+    "current_stock": 64
+  },
+  "mixed_greens": {
+    "name": "Mixed Greens",
+    "id": "mixed_greens",
+    "unit": "grams",
+    "shelf_life_days": 4,
+    "lead_time_days": 2,
+    "unit_cost": 0.008,
+    "min_order": 500,
+    "current_stock": 389
+  },
+  "cucumber": {
+    "name": "Cucumber",
+    "id": "cucumber",
+    "unit": "grams",
+    "shelf_life_days": 7,
+    "lead_time_days": 2,
+    "unit_cost": 0.004,
+    "min_order": 500,
+    "current_stock": 181
+  },
+  "vinaigrette": {
+    "name": "Vinaigrette",
+    "id": "vinaigrette",
+    "unit": "ml",
+    "shelf_life_days": 30,
+    "lead_time_days": 2,
+    "unit_cost": 0.008,
+    "min_order": 500,
+    "current_stock": 107
+  }
+}

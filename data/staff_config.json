@@ -1,0 +1,46 @@
+{
+  "roles": {
+    "server": {
+      "covers_per_staff": 5,
+      "min_per_shift": 1,
+      "max_per_shift": 10,
+      "station": "front_of_house",
+      "hourly_wage": 12.0
+    },
+    "bartender": {
+      "covers_per_staff": 10,
+      "min_per_shift": 1,
+      "max_per_shift": 4,
+      "station": "bar",
+      "hourly_wage": 14.0
+    },
+    "host": {
+      "covers_per_staff": 15,
+      "min_per_shift": 1,
+      "max_per_shift": 3,
+      "station": "front_of_house",
+      "hourly_wage": 11.0
+    },
+    "line_cook": {
+      "covers_per_staff": 7,
+      "min_per_shift": 1,
+      "max_per_shift": 8,
+      "station": "kitchen",
+      "hourly_wage": 16.0
+    },
+    "prep_cook": {
+      "covers_per_staff": 12,
+      "min_per_shift": 1,
+      "max_per_shift": 4,
+      "station": "kitchen",
+      "hourly_wage": 13.0
+    },
+    "dishwasher": {
+      "covers_per_staff": 12,
+      "min_per_shift": 1,
+      "max_per_shift": 3,
+      "station": "kitchen",
+      "hourly_wage": 11.0
+    }
+  }
+}

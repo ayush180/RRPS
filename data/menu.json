@@ -1,0 +1,284 @@
+[
+  {
+    "id": "grilled_salmon",
+    "name": "Grilled Salmon",
+    "category": "mains",
+    "price": 24.0,
+    "popularity": 0.12,
+    "recipe": {
+      "salmon_fillet": 200,
+      "lemon": 30,
+      "olive_oil": 15,
+      "asparagus": 80,
+      "butter": 20
+    }
+  },
+  {
+    "id": "chicken_parm",
+    "name": "Chicken Parmesan",
+    "category": "mains",
+    "price": 18.0,
+    "popularity": 0.1,
+    "recipe": {
+      "chicken_breast": 220,
+      "mozzarella": 60,
+      "tomato_sauce": 100,
+      "breadcrumbs": 40,
+      "pasta": 150
+    }
+  },
+  {
+    "id": "ribeye_steak",
+    "name": "Ribeye Steak",
+    "category": "mains",
+    "price": 32.0,
+    "popularity": 0.08,
+    "recipe": {
+      "ribeye": 300,
+      "butter": 30,
+      "garlic": 10,
+      "rosemary": 5,
+      "potato": 200
+    }
+  },
+  {
+    "id": "mushroom_risotto",
+    "name": "Mushroom Risotto",
+    "category": "mains",
+    "price": 16.0,
+    "popularity": 0.07,
+    "recipe": {
+      "arborio_rice": 100,
+      "mushrooms": 120,
+      "parmesan": 40,
+      "onion": 50,
+      "white_wine": 50,
+      "butter": 25
+    }
+  },
+  {
+    "id": "fish_tacos",
+    "name": "Fish Tacos",
+    "category": "mains",
+    "price": 15.0,
+    "popularity": 0.08,
+    "recipe": {
+      "white_fish": 180,
+      "tortillas": 90,
+      "cabbage": 60,
+      "lime": 20,
+      "sour_cream": 30,
+      "avocado": 50
+    }
+  },
+  {
+    "id": "caesar_salad",
+    "name": "Caesar Salad",
+    "category": "starters",
+    "price": 12.0,
+    "popularity": 0.09,
+    "recipe": {
+      "romaine_lettuce": 150,
+      "parmesan": 25,
+      "croutons": 30,
+      "caesar_dressing": 40,
+      "lemon": 10
+    }
+  },
+  {
+    "id": "tomato_soup",
+    "name": "Tomato Basil Soup",
+    "category": "starters",
+    "price": 9.0,
+    "popularity": 0.06,
+    "recipe": {
+      "tomatoes": 250,
+      "basil": 10,
+      "cream": 50,
+      "onion": 40,
+      "garlic": 8
+    }
+  },
+  {
+    "id": "bruschetta",
+    "name": "Bruschetta",
+    "category": "starters",
+    "price": 10.0,
+    "popularity": 0.05,
+    "recipe": {
+      "bread": 120,
+      "tomatoes": 100,
+      "basil": 8,
+      "olive_oil": 15,
+      "garlic": 5
+    }
+  },
+  {
+    "id": "calamari",
+    "name": "Fried Calamari",
+    "category": "starters",
+    "price": 13.0,
+    "popularity": 0.06,
+    "recipe": {
+      "calamari": 200,
+      "flour": 50,
+      "lemon": 20,
+      "marinara_sauce": 60
+    }
+  },
+  {
+    "id": "wings",
+    "name": "Buffalo Wings",
+    "category": "starters",
+    "price": 14.0,
+    "popularity": 0.05,
+    "recipe": {
+      "chicken_wings": 300,
+      "hot_sauce": 50,
+      "butter": 25,
+      "celery": 40,
+      "blue_cheese_dressing": 30
+    }
+  },
+  {
+    "id": "margherita_pizza",
+    "name": "Margherita Pizza",
+    "category": "mains",
+    "price": 14.0,
+    "popularity": 0.06,
+    "recipe": {
+      "pizza_dough": 250,
+      "mozzarella": 100,
+      "tomato_sauce": 80,
+      "basil": 5,
+      "olive_oil": 10
+    }
+  },
+  {
+    "id": "pasta_carbonara",
+    "name": "Pasta Carbonara",
+    "category": "mains",
+    "price": 16.0,
+    "popularity": 0.05,
+    "recipe": {
+      "pasta": 180,
+      "pancetta": 80,
+      "egg": 60,
+      "parmesan": 35,
+      "black_pepper": 3
+    }
+  },
+  {
+    "id": "veggie_burger",
+    "name": "Veggie Burger",
+    "category": "mains",
+    "price": 14.0,
+    "popularity": 0.04,
+    "recipe": {
+      "veggie_patty": 150,
+      "burger_bun": 80,
+      "lettuce": 30,
+      "tomatoes": 40,
+      "onion": 20,
+      "pickles": 15
+    }
+  },
+  {
+    "id": "shrimp_scampi",
+    "name": "Shrimp Scampi",
+    "category": "mains",
+    "price": 22.0,
+    "popularity": 0.04,
+    "recipe": {
+      "shrimp": 200,
+      "pasta": 150,
+      "garlic": 12,
+      "white_wine": 60,
+      "butter": 30,
+      "lemon": 15
+    }
+  },
+  {
+    "id": "chocolate_cake",
+    "name": "Chocolate Lava Cake",
+    "category": "desserts",
+    "price": 10.0,
+    "popularity": 0.05,
+    "recipe": {
+      "dark_chocolate": 80,
+      "butter": 40,
+      "egg": 50,
+      "flour": 30,
+      "sugar": 40
+    }
+  },
+  {
+    "id": "tiramisu",
+    "name": "Tiramisu",
+    "category": "desserts",
+    "price": 11.0,
+    "popularity": 0.04,
+    "recipe": {
+      "mascarpone": 80,
+      "espresso": 40,
+      "ladyfingers": 60,
+      "cocoa_powder": 10,
+      "egg": 40,
+      "sugar": 25
+    }
+  },
+  {
+    "id": "cheesecake",
+    "name": "New York Cheesecake",
+    "category": "desserts",
+    "price": 10.0,
+    "popularity": 0.03,
+    "recipe": {
+      "cream_cheese": 100,
+      "sugar": 35,
+      "egg": 45,
+      "graham_crackers": 40,
+      "butter": 20,
+      "vanilla": 5
+    }
+  },
+  {
+    "id": "garlic_bread",
+    "name": "Garlic Bread",
+    "category": "sides",
+    "price": 6.0,
+    "popularity": 0.04,
+    "recipe": {
+      "bread": 150,
+      "garlic": 15,
+      "butter": 30,
+      "parsley": 5
+    }
+  },
+  {
+    "id": "french_fries",
+    "name": "Truffle Fries",
+    "category": "sides",
+    "price": 8.0,
+    "popularity": 0.05,
+    "recipe": {
+      "potato": 250,
+      "truffle_oil": 10,
+      "parmesan": 15,
+      "parsley": 3
+    }
+  },
+  {
+    "id": "side_salad",
+    "name": "House Salad",
+    "category": "sides",
+    "price": 7.0,
+    "popularity": 0.04,
+    "recipe": {
+      "mixed_greens": 120,
+      "tomatoes": 40,
+      "cucumber": 40,
+      "vinaigrette": 30
+    }
+  }
+]
